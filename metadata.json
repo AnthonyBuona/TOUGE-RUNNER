@@ -1,0 +1,6 @@
+{
+  "name": "Touge Simulator: Realism Engine",
+  "description": "A hyper-realistic JDM Touge driving simulator featuring inertial physics, PBR materials, and a dark mountain pass atmosphere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
